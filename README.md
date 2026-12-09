@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📊 Telco Customer Churn Prediction
 
 An end-to-end Machine Learning project that predicts whether a telecommunications customer is likely to discontinue their service. The project involves data preprocessing, exploratory data analysis, feature engineering, model training, and performance evaluation to identify the most effective classification model.
