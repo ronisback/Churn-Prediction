@@ -158,6 +158,3 @@ Computer Science & Engineering | Data Science & Machine Learning Enthusiast
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
-=======
-# Churn-Prediction
->>>>>>> 35d363af40542c1b1866685aa3dacd4453a70714
